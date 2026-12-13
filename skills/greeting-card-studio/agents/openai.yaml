@@ -1,0 +1,4 @@
+interface:
+  display_name: "Greeting Card Studio"
+  short_description: "制作离线电子贺卡，学习圣诞、生日和感谢卡的设计与排版"
+  default_prompt: "用 $greeting-card-studio 制作一张能在浏览器打开的中文生日贺卡。"
